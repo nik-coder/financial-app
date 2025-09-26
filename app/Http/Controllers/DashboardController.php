@@ -15,11 +15,11 @@ class DashboardController extends Controller
         $this->svc = $svc;
     }
 
-    public function index()
-    {
-        $properties = Property::orderBy('property_name')->get(['property_id','property_name']);
-        return view('dashboard', compact('properties'));
-    }
+public function index()
+{
+    $properties = \App\Models\Property::orderBy('property_name')->get(['property_id','property_name']);
+    return view('dashboard', compact('properties'));
+}
 
     public function overview(Request $r)
     {

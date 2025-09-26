@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <title>Financial Dashboard</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    @vite(['resources/js/app.js'])
+    {{ Vite::asset('resources/js/app.js') }}
     <style>
         body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin: 0; padding: 1rem; background:#f7fafc; color:#111827; }
         .container { max-width:1200px; margin:0 auto; }
@@ -15,6 +15,25 @@
 </head>
 <body>
 <div id="app" class="container">
+<script>
+  // expose properties coming from controller
+  window.LaravelProperties = @json($properties ?? []);
+  // ensure currency meta exists
+  if (!document.querySelector('meta[name="currency"]')) {
+    const m = document.createElement('meta'); m.name = 'currency'; m.content = '{{ env("CURRENCY","EUR") }}'; document.head.appendChild(m);
+  }
+
+  // Helper: populate select[multiple] if Blade didn't
+  document.addEventListener('DOMContentLoaded', function () {
+    const sel = document.querySelector('select[multiple]');
+    if (sel && (!sel.options || sel.options.length === 0) && window.LaravelProperties && window.LaravelProperties.length) {
+      sel.innerHTML = window.LaravelProperties.map(p => `<option value="${p.property_id}">${p.property_name}</option>`).join('');
+    }
+
+    // debug: print what Vue will read
+    console.info('LaravelProperties', window.LaravelProperties);
+  });
+</script>
     <h2>Financial Dashboard - Short-Term Rentals</h2>
 
     <div class="filters chart-card">
@@ -96,5 +115,19 @@
         </div>
     </div>
 </div>
+
+<div id="debug-properties">
+  <pre id="props-json">@json($properties)</pre>
+</div>
+
+<script>
+    window.LaravelProperties = @json($properties ?? []);
+    // expose currency for Chart formatting
+    document.head.insertAdjacentHTML('beforeend','<meta name="currency" content="{{ env("CURRENCY","EUR") }}">');
+</script>
+<script>
+  window.LaravelProperties = @json($properties ?? []);
+</script>
+
 </body>
 </html>
