@@ -1,0 +1,59 @@
+{
+  "properties": [
+    { "property_id": 101, "property_name": "River View Apt", "reviews_count": 58, "average_review_score": 4.72 },
+    { "property_id": 102, "property_name": "Downtown Loft", "reviews_count": 74, "average_review_score": 4.89 },
+    { "property_id": 103, "property_name": "Cozy Cottage", "reviews_count": 42, "average_review_score": 4.55 },
+    { "property_id": 104, "property_name": "Airport Studio", "reviews_count": 21, "average_review_score": 4.20 },
+    { "property_id": 105, "property_name": "Hilltop Villa", "reviews_count": 33, "average_review_score": 4.95 }
+  ],
+  "reservations": [
+    { "reservation_id": 9001, "property_id": 101, "property_name": "River View Apt", "guest_name": "Alice", "reservation_date": "2023-05-01T10:12:00", "check_in": "2023-06-10", "check_out": "2023-06-15", "reservation_revenue": 750.00 },
+    { "reservation_id": 9002, "property_id": 101, "property_name": "River View Apt", "guest_name": "Bob", "reservation_date": "2023-06-01T09:00:00", "check_in": "2023-06-20", "check_out": "2023-06-22", "reservation_revenue": 280.00 },
+    { "reservation_id": 9003, "property_id": 102, "property_name": "Downtown Loft", "guest_name": "Claire", "reservation_date": "2023-07-10T14:30:00", "check_in": "2023-08-01", "check_out": "2023-08-04", "reservation_revenue": 540.00 },
+    { "reservation_id": 9004, "property_id": 102, "property_name": "Downtown Loft", "guest_name": "Dan", "reservation_date": "2023-07-29T08:20:00", "check_in": "2023-08-05", "check_out": "2023-08-06", "reservation_revenue": 120.00 },
+    { "reservation_id": 9005, "property_id": 103, "property_name": "Cozy Cottage", "guest_name": "Eve", "reservation_date": "2023-12-01T12:00:00", "check_in": "2024-01-05", "check_out": "2024-01-12", "reservation_revenue": 980.00 },
+    { "reservation_id": 9006, "property_id": 103, "property_name": "Cozy Cottage", "guest_name": "Frank", "reservation_date": "2024-02-20T16:45:00", "check_in": "2024-03-01", "check_out": "2024-03-03", "reservation_revenue": 210.00 },
+    { "reservation_id": 9007, "property_id": 104, "property_name": "Airport Studio", "guest_name": "Grace", "reservation_date": "2024-04-10T05:10:00", "check_in": "2024-04-20", "check_out": "2024-04-21", "reservation_revenue": 90.00 },
+    { "reservation_id": 9008, "property_id": 105, "property_name": "Hilltop Villa", "guest_name": "Hank", "reservation_date": "2024-06-01T11:00:00", "check_in": "2024-07-01", "check_out": "2024-07-07", "reservation_revenue": 2400.00 },
+    { "reservation_id": 9009, "property_id": 105, "property_name": "Hilltop Villa", "guest_name": "Ivy", "reservation_date": "2024-06-20T09:00:00", "check_in": "2024-07-15", "check_out": "2024-07-20", "reservation_revenue": 1750.00 },
+    { "reservation_id": 9010, "property_id": 101, "property_name": "River View Apt", "guest_name": "Jack", "reservation_date": "2024-07-01T13:00:00", "check_in": "2024-07-04", "check_out": "2024-07-06", "reservation_revenue": 320.00 },
+    { "reservation_id": 9011, "property_id": 102, "property_name": "Downtown Loft", "guest_name": "Kara", "reservation_date": "2024-08-12T18:00:00", "check_in": "2024-08-30", "check_out": "2024-09-02", "reservation_revenue": 660.00 },
+    { "reservation_id": 9012, "property_id": 103, "property_name": "Cozy Cottage", "guest_name": "Leo", "reservation_date": "2024-09-01T09:00:00", "check_in": "2024-09-10", "check_out": "2024-09-13", "reservation_revenue": 450.00 },
+    { "reservation_id": 9013, "property_id": 104, "property_name": "Airport Studio", "guest_name": "Mia", "reservation_date": "2024-10-10T07:30:00", "check_in": "2024-10-15", "check_out": "2024-10-16", "reservation_revenue": 95.00 },
+    { "reservation_id": 9014, "property_id": 104, "property_name": "Airport Studio", "guest_name": "Ned", "reservation_date": "2024-10-12T06:00:00", "check_in": "2024-10-14", "check_out": "2024-10-15", "reservation_revenue": 95.00 },
+    { "reservation_id": 9015, "property_id": 101, "property_name": "River View Apt", "guest_name": "Olga", "reservation_date": "2024-11-01T20:00:00", "check_in": "2024-11-20", "check_out": "2024-11-25", "reservation_revenue": 875.00 },
+    { "reservation_id": 9016, "property_id": 102, "property_name": "Downtown Loft", "guest_name": "Pete", "reservation_date": "2025-01-05T10:00:00", "check_in": "2025-01-10", "check_out": "2025-01-12", "reservation_revenue": 260.00 },
+    { "reservation_id": 9017, "property_id": 103, "property_name": "Cozy Cottage", "guest_name": "Quinn", "reservation_date": "2025-03-01T12:00:00", "check_in": "2025-03-05", "check_out": "2025-03-07", "reservation_revenue": 240.00 },
+    { "reservation_id": 9018, "property_id": 105, "property_name": "Hilltop Villa", "guest_name": "Rita", "reservation_date": "2025-05-15T09:00:00", "check_in": "2025-06-01", "check_out": "2025-06-10", "reservation_revenue": 3600.00 },
+    { "reservation_id": 9019, "property_id": 105, "property_name": "Hilltop Villa", "guest_name": "Sam", "reservation_date": "2025-05-20T10:30:00", "check_in": "2025-05-25", "check_out": "2025-05-28", "reservation_revenue": 1100.00 },
+    { "reservation_id": 9020, "property_id": 101, "property_name": "River View Apt", "guest_name": "Tina", "reservation_date": "2025-07-01T09:00:00", "check_in": "2025-07-03", "check_out": "2025-07-04", "reservation_revenue": 140.00 },
+    { "reservation_id": 9021, "property_id": 102, "property_name": "Downtown Loft", "guest_name": "Uma", "reservation_date": "2025-08-01T15:00:00", "check_in": "2025-08-15", "check_out": "2025-08-18", "reservation_revenue": 780.00 },
+    { "reservation_id": 9022, "property_id": 103, "property_name": "Cozy Cottage", "guest_name": "Vik", "reservation_date": "2025-08-10T11:00:00", "check_in": "2025-08-20", "check_out": "2025-08-22", "reservation_revenue": 220.00 }
+  ],
+  "reviews": [
+    { "review_id": 7001, "property_id": 101, "property_name": "River View Apt", "review_date": "2023-06-17", "rating": 5 },
+    { "review_id": 7002, "property_id": 101, "property_name": "River View Apt", "review_date": "2023-06-23", "rating": 4 },
+    { "review_id": 7003, "property_id": 102, "property_name": "Downtown Loft", "review_date": "2023-08-05", "rating": 5 },
+    { "review_id": 7004, "property_id": 102, "property_name": "Downtown Loft", "review_date": "2023-08-06", "rating": 5 },
+    { "review_id": 7005, "property_id": 103, "property_name": "Cozy Cottage", "review_date": "2024-01-13", "rating": 4 },
+    { "review_id": 7006, "property_id": 103, "property_name": "Cozy Cottage", "review_date": "2024-03-04", "rating": 5 },
+    { "review_id": 7007, "property_id": 104, "property_name": "Airport Studio", "review_date": "2024-04-21", "rating": 4 },
+    { "review_id": 7008, "property_id": 105, "property_name": "Hilltop Villa", "review_date": "2024-07-08", "rating": 5 },
+    { "review_id": 7009, "property_id": 101, "property_name": "River View Apt", "review_date": "2024-07-07", "rating": 4 },
+    { "review_id": 7010, "property_id": 102, "property_name": "Downtown Loft", "review_date": "2024-09-03", "rating": 5 },
+    { "review_id": 7011, "property_id": 103, "property_name": "Cozy Cottage", "review_date": "2024-09-14", "rating": 4 },
+    { "review_id": 7012, "property_id": 104, "property_name": "Airport Studio", "review_date": "2024-10-16", "rating": 3 },
+    { "review_id": 7013, "property_id": 105, "property_name": "Hilltop Villa", "review_date": "2025-06-11", "rating": 5 },
+    { "review_id": 7014, "property_id": 105, "property_name": "Hilltop Villa", "review_date": "2025-06-12", "rating": 5 },
+    { "review_id": 7015, "property_id": 102, "property_name": "Downtown Loft", "review_date": "2025-08-18", "rating": 4 },
+    { "review_id": 7016, "property_id": 103, "property_name": "Cozy Cottage", "review_date": "2025-08-23", "rating": 5 }
+  ],
+  "maintenance_blocks": [
+    { "maintenance_id": 5001, "property_id": 101, "property_name": "River View Apt", "start_date": "2023-09-01", "end_date": "2023-09-05", "blocked_days": 5 },
+    { "maintenance_id": 5002, "property_id": 102, "property_name": "Downtown Loft", "start_date": "2024-02-10", "end_date": "2024-02-12", "blocked_days": 3 },
+    { "maintenance_id": 5003, "property_id": 103, "property_name": "Cozy Cottage", "start_date": "2024-12-20", "end_date": "2025-01-05", "blocked_days": 17 },
+    { "maintenance_id": 5004, "property_id": 105, "property_name": "Hilltop Villa", "start_date": "2025-05-28", "end_date": "2025-05-30", "blocked_days": 3 },
+    { "maintenance_id": 5005, "property_id": 104, "property_name": "Airport Studio", "start_date": "2024-10-01", "end_date": "2024-10-03", "blocked_days": 3 },
+    { "maintenance_id": 5006, "property_id": 105, "property_name": "Hilltop Villa", "start_date": "2024-12-24", "end_date": "2024-12-27", "blocked_days": 4 }
+  ]
+}
