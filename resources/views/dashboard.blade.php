@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <title>Financial Dashboard</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    {{ Vite::asset('resources/js/app.js') }}
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
     <style>
         body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin: 0; padding: 1rem; background:#f7fafc; color:#111827; }
         .container { max-width:1200px; margin:0 auto; }
